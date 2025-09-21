@@ -1,0 +1,17 @@
+myenv
+Foodimg2Ing/data/ingr_vocab.pkl
+Foodimg2Ing/data/instr_vocab.pkl
+Foodimg2Ing/data/modelbest.ckpt
+
+__pycache__/
+# Python cache files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Jupyter notebook checkpoints
+.ipynb_checkpoints/
+
+# Byte-compiled / optimized / DLL files
+*.so
+*.pyd
